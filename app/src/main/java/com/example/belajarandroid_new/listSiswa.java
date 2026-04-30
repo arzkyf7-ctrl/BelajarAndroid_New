@@ -28,9 +28,11 @@ public class listSiswa extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+//        RecyclerView rv_listsiswa;
         rv_listsiswa = (RecyclerView) findViewById(R.id.rv_listSiswa);
         adapterListSiswa adapter = getAdapterListSiswa();
 
+//        LayoutManager
         rv_listsiswa.setLayoutManager(new LinearLayoutManager(this));
         rv_listsiswa.setAdapter(adapter);
     }
